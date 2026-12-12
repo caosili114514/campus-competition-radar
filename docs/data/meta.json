@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
   "data_mode": "live",
-  "generated_at": "2026-12-11T17:15:06+08:00",
+  "generated_at": "2026-12-12T17:34:02+08:00",
   "last_run": {
-    "started_at": "2026-12-11T17:14:21+08:00",
-    "finished_at": "2026-12-11T17:15:06+08:00",
+    "started_at": "2026-12-12T17:33:11+08:00",
+    "finished_at": "2026-12-12T17:34:02+08:00",
     "status": "success",
     "message": "采集完成；共输出 6 条 live 记录，全部仍需人工核验。"
   },
@@ -21,25 +21,6 @@
     "manual_skipped_count": 0
   },
   "run_history": [
-    {
-      "run_id": "run_20261025T024249+0800_801c5e",
-      "started_at": "2026-10-25T02:42:49+08:00",
-      "finished_at": "2026-10-25T02:42:49+08:00",
-      "status": "skipped",
-      "message": "按 update_frequency/robots.txt 规则跳过 6 个启用来源（未到周期 6，manual 0，robots 0）；保留历史 5 条记录，本次未新增。",
-      "source_count": 6,
-      "success_count": 0,
-      "failure_count": 0,
-      "robots_blocked_count": 0,
-      "not_due_count": 6,
-      "manual_skipped_count": 0,
-      "skipped_count": 6,
-      "records_added": 0,
-      "records_updated": 0,
-      "content_changed": 0,
-      "record_count": 5,
-      "pending_verification_count": 5
-    },
     {
       "run_id": "run_20261025T123849+0800_09b9ca",
       "started_at": "2026-10-25T12:38:49+08:00",
@@ -970,49 +951,68 @@
       "content_changed": 2,
       "record_count": 6,
       "pending_verification_count": 6
+    },
+    {
+      "run_id": "run_20261212T173311+0800_ece0a8",
+      "started_at": "2026-12-12T17:33:11+08:00",
+      "finished_at": "2026-12-12T17:34:02+08:00",
+      "status": "success",
+      "message": "采集完成；共输出 6 条 live 记录，全部仍需人工核验。",
+      "source_count": 6,
+      "success_count": 6,
+      "failure_count": 0,
+      "robots_blocked_count": 0,
+      "not_due_count": 0,
+      "manual_skipped_count": 0,
+      "skipped_count": 0,
+      "records_added": 0,
+      "records_updated": 2,
+      "content_changed": 2,
+      "record_count": 6,
+      "pending_verification_count": 6
     }
   ],
   "source_schedule": [
     {
       "id": "jsjds_blcu",
       "update_frequency": "daily",
-      "last_checked_at": "2026-12-11T17:14:21+08:00",
-      "last_success_at": "2026-12-11T17:14:21+08:00",
+      "last_checked_at": "2026-12-12T17:33:11+08:00",
+      "last_success_at": "2026-12-12T17:33:11+08:00",
       "status": "success"
     },
     {
       "id": "ciscn",
       "update_frequency": "daily",
-      "last_checked_at": "2026-12-11T17:14:21+08:00",
-      "last_success_at": "2026-12-11T17:14:21+08:00",
+      "last_checked_at": "2026-12-12T17:33:11+08:00",
+      "last_success_at": "2026-12-12T17:33:11+08:00",
       "status": "success"
     },
     {
       "id": "nuedc",
       "update_frequency": "daily",
-      "last_checked_at": "2026-12-11T17:14:21+08:00",
-      "last_success_at": "2026-12-11T17:14:21+08:00",
+      "last_checked_at": "2026-12-12T17:33:11+08:00",
+      "last_success_at": "2026-12-12T17:33:11+08:00",
       "status": "success"
     },
     {
       "id": "mcm",
       "update_frequency": "daily",
-      "last_checked_at": "2026-12-11T17:14:21+08:00",
-      "last_success_at": "2026-12-11T17:14:21+08:00",
+      "last_checked_at": "2026-12-12T17:33:11+08:00",
+      "last_success_at": "2026-12-12T17:33:11+08:00",
       "status": "empty"
     },
     {
       "id": "sun_ada",
       "update_frequency": "daily",
-      "last_checked_at": "2026-12-11T17:14:21+08:00",
-      "last_success_at": "2026-12-11T17:14:21+08:00",
+      "last_checked_at": "2026-12-12T17:33:11+08:00",
+      "last_success_at": "2026-12-12T17:33:11+08:00",
       "status": "empty"
     },
     {
       "id": "fwwb",
       "update_frequency": "daily",
-      "last_checked_at": "2026-12-11T17:14:21+08:00",
-      "last_success_at": "2026-12-11T17:14:21+08:00",
+      "last_checked_at": "2026-12-12T17:33:11+08:00",
+      "last_success_at": "2026-12-12T17:33:11+08:00",
       "status": "empty"
     }
   ],
