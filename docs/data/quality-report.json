@@ -1,29 +1,29 @@
 {
   "schema_version": "1.0.0",
   "data_mode": "live",
-  "generated_at": "2026-12-16T16:33:02+08:00",
+  "generated_at": "2026-12-17T08:05:13+08:00",
   "summary": {
-    "message": "共 6 条记录；待人工核验 6 条；来源 6 个（启用 6，成功 0，失败 0）；链接事实已检查 6 次。",
-    "record_count": 6,
-    "pending_verification_count": 6,
+    "message": "共 7 条记录；待人工核验 7 条；来源 6 个（启用 6，成功 5，失败 0）；链接事实已检查 7 次。",
+    "record_count": 7,
+    "pending_verification_count": 7,
     "verified_record_count": 0
   },
-  "summary_text": "共 6 条记录；待人工核验 6 条；来源 6 个（启用 6，成功 0，失败 0）；链接事实已检查 6 次。",
+  "summary_text": "共 7 条记录；待人工核验 7 条；来源 6 个（启用 6，成功 5，失败 0）；链接事实已检查 7 次。",
   "totals": {
-    "record_count": 6,
+    "record_count": 7,
     "verified_record_count": 0,
-    "pending_verification_count": 6,
+    "pending_verification_count": 7,
     "source_count": 6,
     "enabled_source_count": 6,
-    "successful_source_count": 0,
+    "successful_source_count": 5,
     "failed_source_count": 0,
-    "skipped_source_count": 6,
+    "skipped_source_count": 1,
     "disabled_source_count": 0,
-    "links_checked": 6
+    "links_checked": 7
   },
   "verification_status_counts": {
     "verified": 0,
-    "pending": 6,
+    "pending": 7,
     "broken": 0,
     "expired": 0,
     "incomplete": 0
@@ -32,104 +32,104 @@
     "open": 0,
     "upcoming": 0,
     "closed": 0,
-    "unknown": 6
+    "unknown": 7
   },
   "field_coverage": {
     "organizer": {
       "present": 2,
-      "total": 6,
-      "percent": 33.3
+      "total": 7,
+      "percent": 28.6
     },
     "category": {
-      "present": 5,
-      "total": 6,
-      "percent": 83.3
+      "present": 6,
+      "total": 7,
+      "percent": 85.7
     },
     "competition_level": {
       "present": 0,
-      "total": 6,
+      "total": 7,
       "percent": 0.0
     },
     "eligible_participants": {
       "present": 4,
-      "total": 6,
-      "percent": 66.7
+      "total": 7,
+      "percent": 57.1
     },
     "team_size": {
       "present": 2,
-      "total": 6,
-      "percent": 33.3
+      "total": 7,
+      "percent": 28.6
     },
     "registration_start": {
       "present": 0,
-      "total": 6,
+      "total": 7,
       "percent": 0.0
     },
     "registration_deadline": {
       "present": 0,
-      "total": 6,
+      "total": 7,
       "percent": 0.0
     },
     "event_start": {
       "present": 1,
-      "total": 6,
-      "percent": 16.7
+      "total": 7,
+      "percent": 14.3
     },
     "event_end": {
       "present": 1,
-      "total": 6,
-      "percent": 16.7
+      "total": 7,
+      "percent": 14.3
     },
     "description": {
-      "present": 6,
-      "total": 6,
+      "present": 7,
+      "total": 7,
       "percent": 100.0
     },
     "requirements": {
       "present": 1,
-      "total": 6,
-      "percent": 16.7
+      "total": 7,
+      "percent": 14.3
     },
     "official_notice_url": {
-      "present": 6,
-      "total": 6,
+      "present": 7,
+      "total": 7,
       "percent": 100.0
     },
     "registration_url": {
       "present": 0,
-      "total": 6,
+      "total": 7,
       "percent": 0.0
     },
     "published_at": {
       "present": 5,
-      "total": 6,
-      "percent": 83.3
+      "total": 7,
+      "percent": 71.4
     },
     "region": {
-      "present": 5,
-      "total": 6,
-      "percent": 83.3
+      "present": 6,
+      "total": 7,
+      "percent": 85.7
     }
   },
   "missing_field_counts": {
-    "organizer": 4,
+    "organizer": 5,
     "category": 1,
-    "competition_level": 6,
-    "eligible_participants": 2,
-    "team_size": 4,
-    "registration_start": 6,
-    "registration_deadline": 6,
-    "event_start": 5,
-    "event_end": 5,
+    "competition_level": 7,
+    "eligible_participants": 3,
+    "team_size": 5,
+    "registration_start": 7,
+    "registration_deadline": 7,
+    "event_start": 6,
+    "event_end": 6,
     "description": 0,
-    "requirements": 5,
+    "requirements": 6,
     "official_notice_url": 0,
-    "registration_url": 6,
-    "published_at": 1,
+    "registration_url": 7,
+    "published_at": 2,
     "region": 1
   },
   "link_check_summary": {
-    "ok": 6,
+    "ok": 7,
     "redirect": 0,
     "timeout": 0,
     "forbidden": 0,
@@ -154,14 +154,14 @@
     "http_error": 0,
     "invalid_url": 0,
     "unknown": 0,
-    "not_checked": 6
+    "not_checked": 7
   },
   "source_summary": {
     "total": 6,
     "enabled": 6,
-    "success": 0,
+    "success": 5,
     "failed": 0,
-    "skipped": 6,
+    "skipped": 1,
     "disabled": 0,
     "verified": 0,
     "needs_manual_verification": 6
@@ -169,8 +169,8 @@
   "warnings": [
     "没有已验证信息源；所有来源和记录均不得标注为官方确认或已核实。",
     "所有自动采集记录均需人工核验；registration_status 仅由明确日期推导，不由链接状态推断。",
-    "6 条链接仅记录为 HTTP 可达，不代表报名开放或报名有效。",
-    "6 个启用来源因 update_frequency、manual 或 robots.txt 规则被跳过；不代表来源无效。",
+    "7 条链接仅记录为 HTTP 可达，不代表报名开放或报名有效。",
+    "1 个启用来源因 update_frequency、manual 或 robots.txt 规则被跳过；不代表来源无效。",
     "所有记录的报名入口均待确认；程序没有根据通知页或首页猜测报名 URL。"
   ],
   "notice": "质量报告描述采集与字段完整度，不构成对赛事真实性、报名开放状态或主办方授权的认证。"
